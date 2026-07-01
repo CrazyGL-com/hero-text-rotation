@@ -1,0 +1,153 @@
+{
+  "name": "Text Rotation",
+  "slug": "text-rotation",
+  "version": 1,
+  "description": "A static prefix with a vertical slot-machine rotator behind it \u2014 each word slides up, settles, and the next one rises into place.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "rotator",
+    "marquee",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": true,
+  "dateCreated": 1780617600000,
+  "poster": "/images/heroes/text-rotation.png",
+  "install": {
+    "package": "@crazygl/hero-text-rotation"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": false,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "none"
+    ],
+    "interactivity": "none"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "prefix",
+            "label": "Prefix",
+            "type": "text",
+            "default": "Built for"
+          },
+          {
+            "id": "rotators",
+            "label": "Rotating words (one per line)",
+            "type": "textarea",
+            "default": "designers.\nfounders.\nstorytellers.\nbuilders."
+          },
+          {
+            "id": "suffix",
+            "label": "Suffix",
+            "type": "text",
+            "default": ""
+          }
+        ]
+      },
+      {
+        "label": "Timing",
+        "fields": [
+          {
+            "id": "holdDuration",
+            "label": "Hold (ms)",
+            "type": "slider",
+            "default": 1800,
+            "min": 300,
+            "max": 6000,
+            "step": 50,
+            "unit": "ms"
+          },
+          {
+            "id": "transitionDuration",
+            "label": "Transition (ms)",
+            "type": "slider",
+            "default": 500,
+            "min": 80,
+            "max": 1500,
+            "step": 10,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Text colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "rotatorColor",
+            "label": "Rotating colour",
+            "type": "color",
+            "default": "#5b8def"
+          },
+          {
+            "id": "fontSize",
+            "label": "Font size",
+            "type": "slider",
+            "default": 92,
+            "min": 24,
+            "max": 200,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 700,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+crazygl-hero[data-crazygl="text-rotation"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="text-rotation"] .crazygl-tr-h { line-height: 1.2; text-align: center; letter-spacing: -0.02em; display: inline-flex; align-items: baseline; justify-content: center; gap: 0.2em; max-width: 96%; flex-wrap: wrap; }
+crazygl-hero[data-crazygl="text-rotation"] .crazygl-tr-prefix,
+crazygl-hero[data-crazygl="text-rotation"] .crazygl-tr-suffix { line-height: 1.2; }
+crazygl-hero[data-crazygl="text-rotation"] .crazygl-tr-slot { position: relative; display: inline-block; overflow: hidden; vertical-align: baseline; line-height: 1.2; will-change: width; }
+crazygl-hero[data-crazygl="text-rotation"] .crazygl-tr-keep { display: inline-block; visibility: hidden; white-space: nowrap; pointer-events: none; line-height: 1.2; }
+crazygl-hero[data-crazygl="text-rotation"] .crazygl-tr-cur { position: absolute; left: 0; top: 0; display: inline-block; will-change: transform, opacity; white-space: nowrap; line-height: 1.2; }
+crazygl-hero[data-crazygl="text-rotation"] .crazygl-tr-nxt { position: absolute; left: 0; top: 0; display: inline-block; will-change: transform, opacity; white-space: nowrap; line-height: 1.2; }
+crazygl-hero[data-crazygl="text-rotation"] .crazygl-tr-measure { position: absolute; left: -9999px; top: -9999px; visibility: hidden; white-space: nowrap; pointer-events: none; }
